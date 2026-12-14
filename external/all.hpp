@@ -121,7 +121,7 @@
     // #include <generator>
     #include <mdspan>
     #include <print>
-    #include <spanstream>
+    // #include <spanstream>
     // #include <stacktrace>
     // #include <stdfloat>
 #endif
